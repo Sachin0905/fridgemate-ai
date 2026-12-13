@@ -1,0 +1,6 @@
+{
+  "name": "Pantry & Skillet",
+  "description": "Snap or type what is in your fridge to get quick meal ideas and a smart missing grocery list.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
